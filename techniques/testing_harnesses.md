@@ -1,0 +1,3 @@
+# Testing Harnesses
+
+A test harness (or testing framework) is the tool you use to write and execute tests. Avoid relying solely on heavy, expensive GUI-based testing tools, as UI tests tend to be volatile and far from the functionality being tested. Instead, use lightweight unit-testing frameworks (like the xUnit family: JUnit, CppUnitLite, etc.). These frameworks allow you to write tests in the same language as your production code, run tests in isolation, and group tests into suites for execution on demand. A good test harness makes writing and running tests simple and focused, which is essential for rapid feedback when working with legacy code.

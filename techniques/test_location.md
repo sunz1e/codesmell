@@ -1,0 +1,3 @@
+# Test Location
+
+When deciding where to place your testing code relative to your production code, you have a few options. The easiest approach is often keeping them in the same directory, but you must consider deployment size constraints. If the software is deployed to clients and size matters, you might need to separate test code from production code. However, separating them can make navigation harder and increase the "tax" of working on the code. Some languages (like Java) allow you to put test classes in a separate directory structure that mirrors the production packages so they are seen as being in the same package. The key is to optimize for ergonomics so that moving between production and test code is seamless.
